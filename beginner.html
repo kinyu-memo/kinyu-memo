@@ -1,0 +1,103 @@
+<!doctype html><html lang=ja><head><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width,initial-scale=1"><title>株初心者のための、やさしいガイド｜僕の金融メモ</title><meta name=description content="株を始めたばかりの人に向けて、レポートの読み方、株の値段が動く理由、よく出てくる数字と言葉をやさしく説明します。"><meta property="og:title" content="株初心者のための、やさしいガイド｜僕の金融メモ"><meta property="og:description" content="株を始めたばかりの人に向けて、レポートの読み方、株の値段が動く理由、よく出てくる数字と言葉をやさしく説明します。"><meta property="og:type" content="website"><meta property="og:site_name" content="僕の金融メモ"><meta property="og:image" content="https://kinyu-memo.com/og/default.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://kinyu-memo.com/beginner.html"><link rel=canonical href="https://kinyu-memo.com/beginner.html"><link rel=alternate type="application/rss+xml" title="僕の金融メモ" href="feed.xml"><style>:root{--bg:#f6f4ee;--paper:#fffdf8;--fg:#1c1b19;--mut:#57534b;--line:#dcd7cb;--rule:#1c1b19;--acc:#7a5240;--pos:#c0392b;--neg:#1f5fa6;--soft:#efebe1}
+@media (prefers-color-scheme:dark){:root{--bg:#141412;--paper:#1b1a17;--fg:#ebe8e0;--mut:#9d988c;--line:#34322c;--rule:#ebe8e0;--acc:#e08b6c;--pos:#ff7f70;--neg:#78b2ff;--soft:#24221e}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-size:17px;line-height:1.9;font-feature-settings:"palt"}
+.mincho,h1,h2,.logo,.lead-title{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif}
+a{color:var(--acc);text-underline-offset:3px}
+header.site{background:var(--paper);border-bottom:1px solid var(--line)}
+header.site .in{max-width:960px;margin:auto;padding:14px 16px;display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+header.site .logo{font-size:20px;font-weight:700;color:var(--fg);text-decoration:none;letter-spacing:.04em}
+header.site nav{display:flex;gap:18px;flex-wrap:wrap}header.site nav a{font-size:15px;color:var(--mut);text-decoration:none}header.site nav a:hover{color:var(--fg)}header.site nav a.beg{color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:0 10px}
+footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:13px;line-height:1.8;margin-top:56px;background:var(--paper)}
+footer.site .in{max-width:960px;margin:auto;padding:22px 16px 30px}footer.site a{color:var(--mut)}
+.muted{color:var(--mut);font-size:14px}
+main{max-width:960px;margin:auto;padding:0 16px 40px}
+.mast{padding:26px 0 16px;border-bottom:3px double var(--rule);margin-bottom:8px}
+.mast .date{font-size:20px;font-weight:700;letter-spacing:.04em;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+.mast h1{margin:0;line-height:1.5}
+.mast p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.sec{font-size:21px;font-weight:700;letter-spacing:.05em;color:var(--fg);margin:40px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--rule);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+.lead{display:grid;grid-template-columns:1.6fr 1fr;gap:32px}
+@media(max-width:760px){.lead{grid-template-columns:1fr;gap:20px}}
+.lead .tag{display:inline-block;font-size:12px;letter-spacing:.08em;color:var(--acc);font-weight:700}
+.lead-title{font-size:clamp(22px,3.6vw,30px);line-height:1.5;margin:6px 0 12px;font-weight:700}
+.lead-title a{color:var(--fg);text-decoration:none}.lead-title a:hover{text-decoration:underline}
+.lead ul{margin:0;padding:0;list-style:none}.lead li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.8}
+.lead li:first-child{border-top:0}.more{display:inline-block;margin-top:10px;font-size:14px}
+.side h3{font-size:13px;letter-spacing:.1em;color:var(--mut);margin:0 0 8px}
+.side .item{display:block;padding:10px 0;border-top:1px solid var(--line);color:var(--fg);text-decoration:none}
+.side .item:first-of-type{border-top:0}.side .item b{display:block;font-size:15px}.side .item span{font-size:13px;color:var(--mut)}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:760px){.videos{grid-template-columns:1fr}}
+.video .frame{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video b{display:block;margin-top:8px;font-size:15px}.video span{font-size:13px;color:var(--mut)}
+.days{list-style:none;margin:0;padding:0}.days li{display:flex;gap:18px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.days .d{min-width:9.5em;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}.days a{font-size:15px}
+.note-box{background:var(--paper);border-left:3px solid var(--acc);padding:14px 18px;font-size:14px;line-height:1.9;margin-top:10px}
+.page h1{font-size:28px;margin:36px 0 10px}.page .card{background:var(--paper);border-top:1px solid var(--line);padding:16px 2px;margin:0}
+.page .card b{display:block;margin-bottom:2px}.lead-p{color:var(--mut)}
+.week{margin:0 0 26px}.wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:6px 0;border-bottom:2px solid var(--rule)}
+.wh b{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:17px}.wk{font-size:14px}
+table.wt{width:100%;border-collapse:collapse;font-size:15px}table.wt th{font-size:12px;color:var(--mut);font-weight:600;text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);letter-spacing:.08em}
+table.wt td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:baseline}table.wt td a{margin-right:14px}
+table.wt .dd{white-space:nowrap;font-variant-numeric:tabular-nums;width:9.5em}
+.day{display:grid;grid-template-columns:9em 1fr 1fr;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}@media(max-width:640px){.day{grid-template-columns:1fr}}.day .dd{font-weight:700;font-variant-numeric:tabular-nums}.slot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.slot .sl{display:inline-block;width:3em;font-size:14px;color:var(--mut)}a.rb,a.vl{display:inline-block;font-size:15px;padding:3px 12px;border:1px solid var(--acc);border-radius:3px;text-decoration:none;line-height:1.7;background:var(--paper)}a.vl{background:var(--acc);color:#fff}@media (prefers-color-scheme:dark){a.vl{color:#141412}}
+a.vl:before{content:"▶ ";font-size:11px}
+.new{display:inline-block;font-size:10px;font-weight:700;color:#fff;background:var(--acc);padding:0 6px;border-radius:2px;margin-left:6px;letter-spacing:.08em;line-height:1.7;vertical-align:2px;font-family:system-ui,sans-serif}
+.notice{display:flex;flex-direction:column;gap:8px}a.nt{display:flex;align-items:center;gap:14px;position:relative;padding:12px 40px 12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px;color:var(--fg);text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.06)}a.nt:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--mut)}a.nt .nd{flex:none;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}a.nt .nm{font-size:16px}a.nt.is-new{border-color:var(--acc);border-left:5px solid var(--acc);animation:drop .55s cubic-bezier(.2,.8,.3,1.2) both}a.nt.is-new .nm{font-weight:700}a.nt.is-new:after{color:var(--acc)}a.nt:hover{border-color:var(--acc)}@media(max-width:520px){a.nt{flex-direction:column;align-items:flex-start;gap:0}}@keyframes drop{from{opacity:0;transform:translateY(-18px) scale(.98)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){a.nt.is-new{animation:none}}
+a.lk{display:block;position:relative;padding:16px 40px 16px 18px;border:1px solid var(--line);border-left:4px solid var(--acc);background:var(--paper);color:var(--fg);text-decoration:none}
+a.lk:hover{border-color:var(--acc)}a.lk b{font-size:18px}a.lk:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:28px;color:var(--acc)}a.lk .d{display:block;font-size:13px;color:var(--mut);margin-top:2px}
+.vlead{margin:0 0 14px;font-size:15px}
+#gq{width:100%;font-size:17px;padding:12px 14px;border:2px solid var(--acc);border-radius:10px;background:var(--paper);color:var(--fg);margin:6px 0 4px}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.gw{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.gw b{font-size:18px}.gw p{margin:4px 0 6px;font-size:15px;line-height:1.75}.gw.hide{display:none}
+.yen{margin:10px 0;padding:12px 14px;border-radius:8px;background:var(--soft)}.yen b{font-size:14px;color:var(--mut);font-weight:600}.yen .v{display:block;font-size:24px;font-weight:700}.yen p{margin:4px 0 0;font-size:13px;color:var(--mut)}
+.page table.t{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:var(--paper)}.page table.t th,.page table.t td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.page table.t th{background:var(--soft);font-weight:600;font-size:14px}.tw2{overflow-x:auto}
+.page h2{font-size:22px;margin:40px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--rule)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.num{background:var(--paper);border:1px solid var(--line);padding:12px 14px}.num b{display:block;font-size:14px;color:var(--mut);font-weight:600}
+.num .v{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}.num .c{display:block;font-size:15px;font-weight:700}.up{color:var(--pos)}.dn{color:var(--neg)}
+.qa{background:var(--paper);border-left:3px solid var(--acc);padding:12px 16px;margin:10px 0}.qa b{display:block}
+a.nisa-in{display:block;margin-top:14px;padding:16px 40px 16px 18px;position:relative;background:var(--paper);border:1px solid var(--acc);border-radius:10px;color:var(--fg);text-decoration:none}
+a.nisa-in b{font-size:18px}a.nisa-in span{display:block;font-size:14px;color:var(--mut)}a.nisa-in:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--acc)}.vlist{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font-size:14px}</style></head><body><header class=site><div class=in><a class=logo href="index.html">僕の金融メモ</a><nav><a href="index.html">ホーム</a><a href="archive.html">これまでのレポート</a><a href="about.html">このメモについて</a><a class=beg href="beginner.html">株初心者はこちら</a></nav></div></header><main><div class=page><p class=muted><a href="index.html">ホーム</a> ／ 株初心者のかたへ</p>
+<h1>株初心者のための、やさしいガイド</h1>
+<p class=lead-p>このサイトのレポートは、毎日の株のニュースを数字で整理したものです。はじめての人でも読めるように、まず知っておきたいことを、順番にやさしく説明します。</p>
+
+<h2>1. このサイトの読み方</h2>
+<div class=qa><b>朝のレポート（平日7時ごろ）</b>夜のあいだに終わったアメリカの株や、円相場の動き、今日の予定をまとめています。「今日の東京の株は、どんな気分で始まりそうか」の手がかりになります。</div>
+<div class=qa><b>夕方のレポート（平日16時45分ごろ）</b>その日の東京の株が、上がったのか下がったのか、何が理由だったのかをまとめています。</div>
+<div class=qa><b>まずは「ひと目でわかる」だけでOK</b>レポートのいちばん上に、その日の要点が3行で書いてあります。慣れるまでは、ここだけ読めば十分です。気になった話があれば、その下の本文を読んでみてください。</div>
+
+<h2>2. 株の値段は、なぜ動くの？</h2>
+<p>株の値段は、「その会社の株を買いたい人」と「売りたい人」のバランスで決まります。買いたい人が多ければ上がり、売りたい人が多ければ下がります。では、何があると買いたい人や売りたい人が増えるのでしょうか。よく出てくる理由は、次のようなものです。</p>
+<div class=qa><b>会社のもうけ（業績・決算）</b>会社が「思ったよりもうかった」「これからもうかりそう」と発表すると、買いたい人が増えやすくなります。反対に、もうけの見通しを下げると、売られやすくなります。</div>
+<div class=qa><b>金利</b>金利が上がると、お金を借りにくくなり、会社のもうけにひびくことがあります。また、預金や国債など株以外にもお金が向かいやすくなります。日本では日銀、アメリカではFRBが金利を決めていて、その発言はレポートでもよく取り上げます。</div>
+<div class=qa><b>円相場（為替）</b>円安（1ドルが何円にもなること）になると、海外で物を売る会社は、円に直したもうけがふえやすくなります。反対に、円高は、そうした会社にとって向かい風になりやすいです。</div>
+<div class=qa><b>アメリカの株</b>日本の株は、前の夜のアメリカの株の動きに引っぱられやすい傾向があります。だから朝のレポートでは、アメリカの株を最初に見ています。</div>
+<div class=qa><b>世の中の出来事</b>選挙や戦争、大きな災害、新しい技術の話題など、先の見通しを変える出来事があると、株の値段も大きく動くことがあります。</div>
+
+<h2>3. よく出てくる数字</h2>
+<div class=tw2><table class=t>
+<tr><th>名前</th><th>何を表しているか</th></tr>
+<tr><td>日経平均</td><td>日本を代表する225社の株価から計算した数字。日本の株全体が上がったか下がったかの目安です。</td></tr>
+<tr><td>TOPIX</td><td>東証に上場している多くの会社の株の動きをまとめた数字。日経平均より、広く全体を表します。</td></tr>
+<tr><td>NYダウ</td><td>アメリカを代表する30社の株価から計算した数字です。</td></tr>
+<tr><td>S&amp;P500</td><td>アメリカの大きな会社およそ500社の株の動きをまとめた数字です。</td></tr>
+<tr><td>ナスダック</td><td>ナスダックという市場に上場している会社の株の動きをまとめた数字。IT・ハイテクの会社が多いのが特徴です。</td></tr>
+<tr><td>ドル円</td><td>1ドルが何円かを表す数字。数字が大きくなると円安、小さくなると円高です。</td></tr>
+</table></div>
+<p class=muted>ほかの言葉は、<a href="glossary.html">用語集</a>でやさしく説明しています。</p>
+
+<h2>4. ニュースによく出る言葉</h2>
+<div class=qa><b>上方修正・下方修正</b>会社が、前に発表したもうけの見通しを、上げること（上方修正）と、下げること（下方修正）です。</div>
+<div class=qa><b>増配</b>株を持っている人に配るお金（配当）を、会社がふやすことです。</div>
+<div class=qa><b>自社株買い</b>会社が、自分の会社の株を買うことです。出回る株が減るので、1株あたりの価値が上がりやすくなります。</div>
+<div class=qa><b>続伸・反落</b>続伸は、前の日に続いて上がること。反落は、上がっていたものが下がることです。</div>
+
+<h2>5. 気をつけたいこと</h2>
+<div class=qa><b>1つのニュースだけで決めない</b>よいニュースが出ても、株の値段が下がることはあります。値動きには、たくさんの理由が重なっています。</div>
+<div class=qa><b>投資にはお金が減るリスクがある</b>株の値段は上がることも下がることもあり、買ったときより値下がりして、お金が減ることがあります。</div>
+<div class=qa><b>新NISAについて</b>税金のしくみは、金融庁のページで確かめた内容を<a href="nisa.html">新NISAのページ</a>にまとめています。</div>
+
+<p class=muted style="margin-top:24px">このページは、株の基本をまとめたもので、投資を勧誘・助長するものではありません。特定の銘柄や商品をすすめるものではなく、売り買いの判断はご自身でお願いします。</p></div></main><footer class=site><div class=in>僕の金融メモは、公開されている情報をまとめた個人のメモです。投資を勧誘・助長するものではありません。売り買いの判断はご自身でお願いします。<br><a href="disclaimer.html">免責事項</a>　<a href="corrections.html">訂正の記録</a>　<a href="privacy.html">プライバシーポリシー・運営者情報</a>　<a href="glossary.html">用語集</a>　<a href="feed.xml">RSS</a></div></footer></body></html>
