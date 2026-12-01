@@ -78,13 +78,13 @@ footer{margin-top:50px;background:var(--ink);color:#c9d3e0;font-size:13px}footer
 table.pk th,table.pk td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}table.pk th{font-size:12px;color:var(--mut);font-weight:600}
 .chip{display:inline-block;font-size:11px;font-weight:700;padding:0 7px;border-radius:2px;background:#e3efe3;color:#1d5e22}.chip.w{background:#fde2e2;color:#a01818}
 /* 初めての人の入口 */
-.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}@media(max-width:640px){.start{grid-template-columns:1fr 1fr;gap:8px}.start a{padding:12px}.start a b{font-size:15px}.start a span{font-size:12px}}
 .start a{display:block;background:var(--paper);border-radius:10px;padding:16px 18px;text-decoration:none;border-top:4px solid var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.05)}
 .start a b{display:block;font-size:17px;margin-bottom:4px}.start a span{font-size:14px;color:var(--mut)}.start a em{font-style:normal;font-size:12px;font-weight:700;color:var(--acc2);letter-spacing:.1em}
 /* 今日の言葉 */
 .word{background:var(--ink);color:#fff;border-radius:10px;padding:18px 20px}.word b{font-size:24px;display:block;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
 .word p{margin:6px 0 10px;color:#dfe6ef}.word a{color:#ff8a80;font-weight:700;text-decoration:none}
-.two{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}@media(max-width:860px){.two{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.two>div{min-width:0}@media(max-width:860px){.two{grid-template-columns:1fr}}
 /* 文字の大きさ */
 .bigbtn{background:#fff;color:var(--ink);border:0;border-radius:999px;font-size:13px;font-weight:700;padding:6px 12px;cursor:pointer}
 html.big body{zoom:1.15}
