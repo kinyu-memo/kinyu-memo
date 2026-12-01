@@ -12,6 +12,10 @@ addEventListener('DOMContentLoaded',function(){
   document.querySelectorAll('[data-big]').forEach(function(b){
     b.addEventListener('click',function(){var on=d.classList.toggle('big');try{localStorage.setItem('big',on?'1':'0');}catch(e){}});
   });
+  // レポート：#s5 のように節へ飛んできたら、その節を開く
+  function openHash(){var id=location.hash.slice(1);if(!id)return;var t=document.getElementById(id);if(!t)return;
+    var dd=t.closest&&t.closest('details');if(dd&&!dd.open){dd.open=true;}t.scrollIntoView();}
+  openHash();addEventListener('hashchange',openHash);
   // 用語集：言葉で探す
   var q=document.getElementById('gq');
   if(q){var ws=document.querySelectorAll('.gw'),n=document.getElementById('gn');
