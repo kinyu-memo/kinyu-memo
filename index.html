@@ -1,63 +1,95 @@
-<!doctype html><html lang=ja><head><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width,initial-scale=1"><title>僕の金融メモ｜毎日の株と経済のメモ</title><meta name=description content="平日の朝と夕方に、株と経済のニュースを数字で整理する個人の金融メモ。初心者にも読めるよう、言葉の解説つき。"><meta property="og:title" content="僕の金融メモ｜毎日の株と経済のメモ"><meta property="og:description" content="平日の朝と夕方に、株と経済のニュースを数字で整理する個人の金融メモ。初心者にも読めるよう、言葉の解説つき。"><meta property="og:type" content="website"><meta property="og:site_name" content="僕の金融メモ"><meta property="og:image" content="https://kinyu-memo.com/og/default.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:url" content="https://kinyu-memo.com/"><link rel=canonical href="https://kinyu-memo.com/"><link rel=alternate type="application/rss+xml" title="僕の金融メモ" href="feed.xml"><style>:root{--bg:#f6f4ee;--paper:#fffdf8;--fg:#1c1b19;--mut:#57534b;--line:#dcd7cb;--rule:#1c1b19;--acc:#8c2f1c;--pos:#c0392b;--neg:#1f5fa6;--soft:#efebe1}
-@media (prefers-color-scheme:dark){:root{--bg:#141412;--paper:#1b1a17;--fg:#ebe8e0;--mut:#9d988c;--line:#34322c;--rule:#ebe8e0;--acc:#e08b6c;--pos:#ff7f70;--neg:#78b2ff;--soft:#24221e}}
+<!doctype html><html lang=ja><head><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width,initial-scale=1"><title>僕の金融メモ｜平日の朝と夕方の株と経済のレポート</title><meta name=description content="平日の朝と夕方に、株と経済のニュースを数字で整理する個人の金融メモ。初心者にも読めるよう、言葉の解説つき。"><meta property="og:title" content="僕の金融メモ｜平日の朝と夕方の株と経済のレポート"><meta property="og:description" content="平日の朝と夕方に、株と経済のニュースを数字で整理する個人の金融メモ。初心者にも読めるよう、言葉の解説つき。"><meta property="og:type" content="website"><meta property="og:site_name" content="僕の金融メモ"><meta property="og:url" content="https://kinyu-memo.com/"><link rel=canonical href="https://kinyu-memo.com/"><meta property="og:image" content="https://kinyu-memo.com/og/default.png"><meta name="twitter:card" content="summary_large_image"><link rel=alternate type="application/rss+xml" title="僕の金融メモ" href="feed.xml"><style>
+:root{--ink:#0f1f33;--ink2:#18304d;--paper:#fffdf8;--bg:#f4f2ec;--fg:#1c1b19;--mut:#5c5850;--line:#ddd7ca;--acc:#b3261e;--acc2:#8c2f1c;--pos:#d03a2f;--neg:#1f63b4;--soft:#efebe1}
+@media (prefers-color-scheme:dark){:root{--paper:#1b1a17;--bg:#121212;--fg:#ece9e1;--mut:#a29d92;--line:#33312c;--soft:#24221e;--pos:#ff7a6e;--neg:#7fb3ff}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-size:17px;line-height:1.9;font-feature-settings:"palt"}
-.mincho,h1,h2,.logo,.lead-title{font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif CJK JP",serif}
-a{color:var(--acc);text-underline-offset:3px}
-header.site{background:var(--paper);border-bottom:1px solid var(--line)}
-header.site .in{max-width:960px;margin:auto;padding:14px 16px;display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
-header.site .logo{font-size:20px;font-weight:700;color:var(--fg);text-decoration:none;letter-spacing:.04em}
-header.site nav{display:flex;gap:18px;flex-wrap:wrap}header.site nav a{font-size:15px;color:var(--mut);text-decoration:none}header.site nav a:hover{color:var(--fg)}
-footer.site{border-top:1px solid var(--line);color:var(--mut);font-size:13px;line-height:1.8;margin-top:56px;background:var(--paper)}
-footer.site .in{max-width:960px;margin:auto;padding:22px 16px 30px}footer.site a{color:var(--mut)}
-.muted{color:var(--mut);font-size:14px}
-main{max-width:960px;margin:auto;padding:0 16px 40px}
-.mast{padding:26px 0 16px;border-bottom:3px double var(--rule);margin-bottom:8px}
-.mast .date{font-size:20px;font-weight:700;letter-spacing:.04em;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
-.mast h1{margin:0;line-height:1.5}
-.mast p{margin:2px 0 0;color:var(--mut);font-size:15px}
-.sec{font-size:21px;font-weight:700;letter-spacing:.05em;color:var(--fg);margin:40px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--rule);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
-.lead{display:grid;grid-template-columns:1.6fr 1fr;gap:32px}
-@media(max-width:760px){.lead{grid-template-columns:1fr;gap:20px}}
-.lead .tag{display:inline-block;font-size:12px;letter-spacing:.08em;color:var(--acc);font-weight:700}
-.lead-title{font-size:clamp(22px,3.6vw,30px);line-height:1.5;margin:6px 0 12px;font-weight:700}
-.lead-title a{color:var(--fg);text-decoration:none}.lead-title a:hover{text-decoration:underline}
-.lead ul{margin:0;padding:0;list-style:none}.lead li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.8}
-.lead li:first-child{border-top:0}.more{display:inline-block;margin-top:10px;font-size:14px}
-.side h3{font-size:13px;letter-spacing:.1em;color:var(--mut);margin:0 0 8px}
-.side .item{display:block;padding:10px 0;border-top:1px solid var(--line);color:var(--fg);text-decoration:none}
-.side .item:first-of-type{border-top:0}.side .item b{display:block;font-size:15px}.side .item span{font-size:13px;color:var(--mut)}
-.videos{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:760px){.videos{grid-template-columns:1fr}}
-.video .frame{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video b{display:block;margin-top:8px;font-size:15px}.video span{font-size:13px;color:var(--mut)}
-.days{list-style:none;margin:0;padding:0}.days li{display:flex;gap:18px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.days .d{min-width:9.5em;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}.days a{font-size:15px}
-.note-box{background:var(--paper);border-left:3px solid var(--acc);padding:14px 18px;font-size:14px;line-height:1.9;margin-top:10px}
-.page h1{font-size:28px;margin:36px 0 10px}.page .card{background:var(--paper);border-top:1px solid var(--line);padding:16px 2px;margin:0}
-.page .card b{display:block;margin-bottom:2px}.lead-p{color:var(--mut)}
-.week{margin:0 0 26px}.wh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:6px 0;border-bottom:2px solid var(--rule)}
-.wh b{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:17px}.wk{font-size:14px}
-table.wt{width:100%;border-collapse:collapse;font-size:15px}table.wt th{font-size:12px;color:var(--mut);font-weight:600;text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);letter-spacing:.08em}
-table.wt td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:baseline}table.wt td a{margin-right:14px}
-table.wt .dd{white-space:nowrap;font-variant-numeric:tabular-nums;width:9.5em}
-.day{display:grid;grid-template-columns:9em 1fr 1fr;gap:6px 16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}@media(max-width:640px){.day{grid-template-columns:1fr}}.day .dd{font-weight:700;font-variant-numeric:tabular-nums}.slot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.slot .sl{display:inline-block;width:3em;font-size:14px;color:var(--mut)}a.rb,a.vl{display:inline-block;font-size:15px;padding:3px 12px;border:1px solid var(--acc);border-radius:3px;text-decoration:none;line-height:1.7;background:var(--paper)}a.vl{background:var(--acc);color:#fff}@media (prefers-color-scheme:dark){a.vl{color:#141412}}
-a.vl:before{content:"▶ ";font-size:11px}
-.new{display:inline-block;font-size:10px;font-weight:700;color:#fff;background:var(--acc);padding:0 6px;border-radius:2px;margin-left:6px;letter-spacing:.08em;line-height:1.7;vertical-align:2px;font-family:system-ui,sans-serif}
-.notice{display:flex;flex-direction:column;gap:8px}a.nt{display:flex;align-items:center;gap:14px;position:relative;padding:12px 40px 12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px;color:var(--fg);text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.06)}a.nt:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--mut)}a.nt .nd{flex:none;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}a.nt .nm{font-size:16px}a.nt.is-new{border-color:var(--acc);border-left:5px solid var(--acc);animation:drop .55s cubic-bezier(.2,.8,.3,1.2) both}a.nt.is-new .nm{font-weight:700}a.nt.is-new:after{color:var(--acc)}a.nt:hover{border-color:var(--acc)}@media(max-width:520px){a.nt{flex-direction:column;align-items:flex-start;gap:0}}@keyframes drop{from{opacity:0;transform:translateY(-18px) scale(.98)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){a.nt.is-new{animation:none}}
-a.lk{display:block;position:relative;padding:16px 40px 16px 18px;border:1px solid var(--line);border-left:4px solid var(--acc);background:var(--paper);color:var(--fg);text-decoration:none}
-a.lk:hover{border-color:var(--acc)}a.lk b{font-size:18px}a.lk:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:28px;color:var(--acc)}a.lk .d{display:block;font-size:13px;color:var(--mut);margin-top:2px}
-.vlead{margin:0 0 14px;font-size:15px}
-#gq{width:100%;font-size:17px;padding:12px 14px;border:2px solid var(--acc);border-radius:10px;background:var(--paper);color:var(--fg);margin:6px 0 4px}
-.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.gw{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-.gw b{font-size:18px}.gw p{margin:4px 0 6px;font-size:15px;line-height:1.75}.gw.hide{display:none}
-.yen{margin:10px 0;padding:12px 14px;border-radius:8px;background:var(--soft)}.yen b{font-size:14px;color:var(--mut);font-weight:600}.yen .v{display:block;font-size:24px;font-weight:700}.yen p{margin:4px 0 0;font-size:13px;color:var(--mut)}
-.page table.t{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0;background:var(--paper)}.page table.t th,.page table.t td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-.page table.t th{background:var(--soft);font-weight:600;font-size:14px}.tw2{overflow-x:auto}
-.page h2{font-size:22px;margin:40px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--rule)}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
-.num{background:var(--paper);border:1px solid var(--line);padding:12px 14px}.num b{display:block;font-size:14px;color:var(--mut);font-weight:600}
-.num .v{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}.num .c{display:block;font-size:15px;font-weight:700}.up{color:var(--pos)}.dn{color:var(--neg)}
-.qa{background:var(--paper);border-left:3px solid var(--acc);padding:12px 16px;margin:10px 0}.qa b{display:block}
-a.nisa-in{display:block;margin-top:14px;padding:16px 40px 16px 18px;position:relative;background:var(--paper);border:1px solid var(--acc);border-radius:10px;color:var(--fg);text-decoration:none}
-a.nisa-in b{font-size:18px}a.nisa-in span{display:block;font-size:14px;color:var(--mut)}a.nisa-in:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--acc)}.vlist{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font-size:14px}</style></head><body><header class=site><div class=in><a class=logo href="index.html">僕の金融メモ</a><nav><a href="index.html">ホーム</a><a href="nisa.html">新NISAの人へ</a><a href="glossary.html">用語集</a><a href="archive.html">これまでのレポート</a><a href="about.html">このメモについて</a></nav></div></header><main><div class=mast><h1 class=date>2026年12月1日（火） 更新</h1><p>平日の朝と夕方、その日の株と経済のニュースを数字で整理しています。</p></div><div class=sec>お知らせ</div><div class=notice><a class="nt is-new" href="r/2026-12-01-evening.html" style="animation-delay:0.00s"><span class=nd>12月1日（火）</span><span class=nm>夕方の株レポートを載せました<span class=new>NEW</span></span></a><a class="nt is-new" href="r/2026-12-01-morning.html" style="animation-delay:0.12s"><span class=nd>12月1日（火）</span><span class=nm>朝の株レポートを載せました<span class=new>NEW</span></span></a></div><a class=nisa-in href="nisa.html"><b>新NISAで投資を始めた人へ</b><span>毎日のニュースで見ておきたい3つの数字と、制度のしくみ</span></a><div class=sec>週ごとのレポート</div><div class=week><div class=wh><b>11月30日（月）〜12月4日（金）の週</b></div><div class=day><div class=dd>12月1日（火）</div><div class=slot><span class=sl>朝</span><a class=rb href="r/2026-12-01-morning.html">レポート</a> <span class=new>NEW</span></div><div class=slot><span class=sl>夕方</span><a class=rb href="r/2026-12-01-evening.html">レポート</a> <span class=new>NEW</span></div></div></div><p><a href="archive.html">これまでの週をすべて見る →</a></p><div class=sec>このメモについて</div><div class=note-box>朝は夜のあいだの海外市場と今日の予定を、夕方はその日の東京市場をまとめています。数字は集めた元のデータと照らし合わせてから載せ、まちがいが見つかったら<a href="corrections.html">訂正の記録</a>に残します。公開されている情報をまとめたもので、投資を勧誘・助長するものではありません。</div></main><footer class=site><div class=in>僕の金融メモは、公開されている情報をまとめた個人のメモです。投資を勧誘・助長するものではありません。売り買いの判断はご自身でお願いします。<br><a href="disclaimer.html">免責事項</a>　<a href="corrections.html">訂正の記録</a>　<a href="privacy.html">プライバシーポリシー・運営者情報</a>　<a href="feed.xml">RSS</a></div></footer></body></html>
+body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-size:16px;line-height:1.8;font-feature-settings:"palt"}
+a{color:inherit}
+.wrap{max-width:1120px;margin:auto;padding:0 16px}
+/* 上の帯 */
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:24px;font-weight:700;letter-spacing:.06em;text-decoration:none;color:#fff}
+.logo small{display:block;font-family:inherit;font-size:11px;letter-spacing:.2em;color:#c9d3e0;font-weight:400}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:#fff;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:4px}.nav a:hover{background:var(--ink2)}
+/* 流れる数字の帯 */
+.tick{background:#0a1626;color:#fff;overflow:hidden;white-space:nowrap;border-bottom:3px solid var(--acc)}
+.tick .run{display:inline-flex;gap:36px;padding:9px 0;animation:run 38s linear infinite;will-change:transform}
+.tick:hover .run{animation-play-state:paused}
+.tick span{font-size:14px;font-variant-numeric:tabular-nums}.tick b{font-weight:600;margin-right:8px;color:#c9d3e0}
+.tick .u{color:#ff8a80}.tick .d{color:#8ab8ff}.tick i{font-style:normal;font-size:11px;color:#8d9bb0;margin-left:6px}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* 1面 */
+.hero{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;margin:22px auto 8px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.slides{position:relative;aspect-ratio:1200/630;border-radius:10px;overflow:hidden;background:var(--ink);box-shadow:0 6px 24px rgba(15,31,51,.18)}
+.slide{position:absolute;inset:0;opacity:0;animation:fade var(--total) infinite;text-decoration:none}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 18px 12px;background:linear-gradient(transparent,rgba(10,22,38,.92));color:#fff;font-weight:700;font-size:16px;line-height:1.5}
+.slide .cap em{display:inline-block;font-style:normal;font-size:11px;background:var(--acc);padding:1px 8px;border-radius:2px;margin-right:8px;letter-spacing:.08em;vertical-align:2px}
+.dots{position:absolute;right:12px;top:12px;display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45)}
+/* スコアボード */
+.board{background:linear-gradient(150deg,var(--acc2),#5a1a10);color:#fff;border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 24px rgba(90,26,16,.25)}
+.board h2{margin:0;font-size:13px;letter-spacing:.2em;font-weight:600;color:#f3d7cf}
+.score{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.score .n{font-size:clamp(34px,6vw,46px);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.01em;line-height:1.1}
+.score .c{font-size:20px;font-weight:700;background:rgba(255,255,255,.14);padding:2px 10px;border-radius:999px}
+.board .sub{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.board .sub div{background:rgba(0,0,0,.18);border-radius:8px;padding:8px 10px}.board .sub b{display:block;font-size:12px;color:#f3d7cf;font-weight:600}
+.board .sub span{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.board .asof{font-size:12px;color:#f3d7cf}
+.board a{color:#fff;font-weight:700;text-decoration:none;border-top:1px solid rgba(255,255,255,.25);padding-top:10px}
+.board a:after{content:" ›"}
+.lead ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.7}.lead li{margin:6px 0;font-weight:600}
+/* 見出し */
+.hd{display:flex;align-items:baseline;gap:12px;margin:38px 0 14px;border-bottom:3px solid var(--ink);padding-bottom:6px}
+.hd h2{margin:0;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:26px;letter-spacing:.08em}
+.hd span{font-size:13px;color:var(--mut)}.hd{flex-wrap:wrap}.hd h2{white-space:nowrap}
+@media(max-width:640px){.hd span{flex-basis:100%;order:3}.top .wrap{gap:6px;padding-top:8px}.nav{margin-left:0;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.nav a{white-space:nowrap;padding:6px 10px}}.hd a{margin-left:auto;font-size:14px;color:var(--acc2);text-decoration:none}
+/* 新着カード */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--paper);border-radius:10px;overflow:hidden;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--soft)}
+.card .b{padding:12px 14px 14px}.card .t{font-weight:700;line-height:1.55;font-size:15px}
+.card .m{font-size:12px;color:var(--mut);margin-bottom:4px}.tag{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--ink);padding:0 7px;border-radius:2px;margin-right:6px}
+.tag.e{background:var(--acc2)}.new{display:inline-block;font-size:10px;font-weight:700;color:#fff;background:var(--acc);padding:0 6px;border-radius:2px;margin-left:6px;animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.55}}
+/* 業種の地図 */
+.smap{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:4px}.smap div{border-radius:6px;padding:7px 9px;font-size:12px;line-height:1.4;min-height:50px}.smap b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
+.gl-sub{display:none}.gl-src{font-size:13px;color:var(--mut)}
+/* 新NISAの帯 */
+.nisa{display:flex;align-items:center;gap:16px;margin:30px 0 0;padding:20px;border-radius:10px;background:var(--ink);color:#fff;text-decoration:none}
+.nisa b{font-size:20px;display:block}.nisa span{font-size:14px;color:#c9d3e0}.nisa:after{content:"›";margin-left:auto;font-size:34px;color:#ff8a80}
+/* 週の一覧（今のものを使う） */
+.week{margin:0 0 22px}.wh{display:flex;justify-content:space-between;flex-wrap:wrap;padding:6px 0;border-bottom:2px solid var(--fg)}.wh b{font-size:16px}
+.day{display:grid;grid-template-columns:9em 1fr 1fr;gap:6px 16px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}@media(max-width:640px){.day{grid-template-columns:1fr}}
+.day .dd{font-weight:700}.slot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.slot .sl{width:3em;font-size:14px;color:var(--mut)}
+a.rb,a.vl{display:inline-block;font-size:14px;padding:2px 12px;border:1px solid var(--acc2);border-radius:3px;text-decoration:none;color:var(--acc2);background:var(--paper)}
+.muted{color:var(--mut);font-size:13px}
+.note{margin-top:30px;background:var(--paper);border-left:4px solid var(--acc2);padding:14px 18px;font-size:14px}
+footer{margin-top:50px;background:var(--ink);color:#c9d3e0;font-size:13px}footer .wrap{padding:24px 16px 34px}footer a{color:#fff;margin-right:14px}
+/* マーケットの数字 */
+.mk{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.mk div{background:var(--paper);border-radius:8px;padding:10px 12px;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.mk b{display:block;font-size:12px;color:var(--mut);font-weight:600}.mk .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+.mk .c{display:block;font-size:14px;font-weight:700}.up{color:var(--pos)}.dn{color:var(--neg)}.mk .ok{color:#2e7d32;font-size:11px;margin-left:4px}
+/* 朝の注目株その後 */
+.tw{overflow-x:auto;background:var(--paper);border-radius:10px}table.pk{width:100%;border-collapse:collapse;font-size:14px}
+table.pk th,table.pk td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}table.pk th{font-size:12px;color:var(--mut);font-weight:600}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:0 7px;border-radius:2px;background:#e3efe3;color:#1d5e22}.chip.w{background:#fde2e2;color:#a01818}
+/* 初めての人の入口 */
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}@media(max-width:640px){.start{grid-template-columns:1fr 1fr;gap:8px}.start a{padding:12px}.start a b{font-size:15px}.start a span{font-size:12px}}
+.start a{display:block;background:var(--paper);border-radius:10px;padding:16px 18px;text-decoration:none;border-top:4px solid var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.start a b{display:block;font-size:17px;margin-bottom:4px}.start a span{font-size:14px;color:var(--mut)}.start a em{font-style:normal;font-size:12px;font-weight:700;color:var(--acc2);letter-spacing:.1em}
+/* 今日の言葉 */
+.word{background:var(--ink);color:#fff;border-radius:10px;padding:18px 20px}.word b{font-size:24px;display:block;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+.word p{margin:6px 0 10px;color:#dfe6ef}.word a{color:#ff8a80;font-weight:700;text-decoration:none}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.two>div{min-width:0}@media(max-width:860px){.two{grid-template-columns:1fr}}
+/* 文字の大きさ */
+.bigbtn{background:#fff;color:var(--ink);border:0;border-radius:999px;font-size:13px;font-weight:700;padding:6px 12px;cursor:pointer}
+html.big body{zoom:1.15}
+/* 下に動かすと出てくる動き（スクリプトが動くときだけ） */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.tick .run,.slide,.new{animation:none}.slide:first-child{opacity:1}.js .rv{opacity:1;transform:none}}
+</style><script src="js/site.js?v=d3ef456e"></script></head><body><header class=top><div class=wrap><a class=logo href="./">僕の金融メモ<small>平日の朝と夕方の株と経済</small></a><nav class=nav><a href="./">ホーム</a><a href="archive.html">これまでのレポート</a><a href="about.html">このメモについて</a></nav><button class=bigbtn type=button data-big>文字を大きく</button></div></header><div class="wrap hero"><style>@keyframes fade{0%{opacity:0}3%{opacity:1}30.3%{opacity:1}33.3%{opacity:0}100%{opacity:0}}</style><div class=slides style="--total:15s"><a class=slide href="r/2026-12-01-evening.html" style="animation-delay:0s"><img src="og/2026-12-01-evening.png" alt="" loading="eager"><span class=cap><em>12月1日（火）夕方</em>日経平均は前日比285.10円高の6万355.85円で4日続伸し、6万円台を保って引けた</span></a><a class=slide href="r/2026-12-01-morning.html" style="animation-delay:5s"><img src="og/2026-12-01-morning.png" alt="" loading="lazy"><span class=cap><em>12月1日（火）朝</em>11月30日の米国株は主要3指数がそろって上昇</span></a><a class=slide href="archive.html" style="animation-delay:10s"><img src="og/default.png" alt="" loading="lazy"><span class=cap><em>これまでのレポート</em>平日の朝と夕方のレポートを、週ごとに</span></a><div class=dots><i></i><i></i><i></i></div></div><div class="board lead"><h2>今日いちばんのこと　12月1日（火）夕方</h2><ol><li>日経平均は前日比285.10円高の6万355.85円で4日続伸し、6万円台を保って引けた。</li><li>上げを引っぱったのはソフトバンクグループで、1銘柄で日経平均を約118円押し上げた。</li><li>注目したいのは広がりだ。</li></ol><a href="r/2026-12-01-evening.html">レポートを全部読む</a></div></div><div class=wrap><div class="hd rv"><h2>新着</h2><span>平日の朝7時ごろと夕方16時45分ごろに更新</span><a href="archive.html">すべて見る ›</a></div><div class=cards><a class="card rv" href="r/2026-12-01-evening.html"><img src="og/2026-12-01-evening.png" alt="" loading="lazy"><div class=b><div class=m><span class="tag e">夕方</span>12月1日（火）<span class=new>NEW</span></div><div class=t>日経平均は前日比285.10円高の6万355.85円で4日続伸し、6万円台を保って引けた</div></div></a><a class="card rv" href="r/2026-12-01-morning.html"><img src="og/2026-12-01-morning.png" alt="" loading="lazy"><div class=b><div class=m><span class="tag">朝</span>12月1日（火）<span class=new>NEW</span></div><div class=t>11月30日の米国株は主要3指数がそろって上昇</div></div></a></div><div class="hd rv"><h2>週ごとのレポート</h2><a href="archive.html">これまでの週 ›</a></div><div class=rv><div class=week><div class=wh><b>11月30日（月）〜12月4日（金）の週</b></div><div class=day><div class=dd>12月1日（火）</div><div class=slot><span class=sl>朝</span><a class=rb href="r/2026-12-01-morning.html">レポート</a> <span class=new>NEW</span></div><div class=slot><span class=sl>夕方</span><a class=rb href="r/2026-12-01-evening.html">レポート</a> <span class=new>NEW</span></div></div></div></div><div class="note rv">朝は夜のあいだの海外市場と今日の予定を、夕方はその日の東京市場をまとめています。事実を確かめてから載せ、まちがいが見つかったら<a href="corrections.html">訂正の記録</a>に残します。公開されている情報をまとめたもので、投資を勧誘・助長するものではありません。</div></div><footer><div class=wrap>僕の金融メモは、公開されている情報をまとめた個人のメモです。投資を勧誘・助長するものではありません。売り買いの判断はご自身でお願いします。<br><br><a href="disclaimer.html">免責事項</a><a href="corrections.html">訂正の記録</a><a href="privacy.html">プライバシーポリシー・運営者情報</a><a href="glossary.html">用語集</a><a href="feed.xml">RSS</a></div></footer></body></html>
